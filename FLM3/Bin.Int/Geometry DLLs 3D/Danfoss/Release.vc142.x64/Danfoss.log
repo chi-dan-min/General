@@ -1,0 +1,128 @@
+﻿  Danfoss.cpp
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(126,43): warning C4244: 'argument': conversion from 'double' to 'short', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1303,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1304,30): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1310,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1311,30): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1328,35): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1340,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1341,28): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1346,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1347,28): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1352,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1353,28): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1354,36): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1355,52): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1360,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1361,28): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1362,36): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1363,52): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1374,42): warning C4244: 'argument': conversion from 'double' to 'short', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1591,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1592,30): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1598,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1599,30): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1605,35): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1606,30): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1609,35): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1614,35): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1624,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1625,28): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1630,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1631,28): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1636,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1637,28): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1638,36): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1639,52): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1644,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1645,28): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1646,36): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1647,52): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(1658,42): warning C4244: 'argument': conversion from 'double' to 'short', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Danfoss\Danfoss.cpp(2091,24): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Danfoss.cpp')
+  
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\Danfoss\Release.vc142.x64\Danfoss.lib and object ..\..\Bin.Int\Geometry DLLs 3D\Danfoss\Release.vc142.x64\Danfoss.exp
+  Danfoss.vcxproj -> C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\Danfoss\Release.vc142.x64\Danfoss.dll
+  C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\Danfoss\Release.vc142.x64\Danfoss.dll
+  1 File(s) copied

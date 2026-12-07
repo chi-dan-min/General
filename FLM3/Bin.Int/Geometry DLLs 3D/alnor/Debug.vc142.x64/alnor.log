@@ -1,0 +1,10 @@
+﻿  alnor.cpp
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Alnor\alnor.cpp(601,16): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/alnor.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Alnor\alnor.cpp(615,11): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/alnor.cpp')
+  
+  alnor.vcxproj -> C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\alnor\Debug.vc142.x64\alnor.dll
+  C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\alnor\Debug.vc142.x64\alnor.dll
+  1 File(s) copied

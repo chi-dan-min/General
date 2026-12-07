@@ -1,0 +1,16 @@
+﻿  CIMI.cpp
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\3D Geometry IMI Valves\CIMI.cpp(4527,50): warning C4305: 'argument': truncation from 'int' to 'bool'
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\3D Geometry IMI Valves\CIMI.cpp(4658,61): warning C4305: 'argument': truncation from 'int' to 'bool'
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\3D Geometry IMI Valves\CIMI.cpp(4899,51): warning C4305: 'argument': truncation from 'int' to 'bool'
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\3D Geometry IMI Valves\CIMI.cpp(5029,62): warning C4305: 'argument': truncation from 'int' to 'bool'
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\3D Geometry IMI Valves\CIMI.cpp(5270,50): warning C4305: 'argument': truncation from 'int' to 'bool'
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\3D Geometry IMI Valves\CIMI.cpp(5400,61): warning C4305: 'argument': truncation from 'int' to 'bool'
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\3D Geometry IMI Valves\CIMI.cpp(5642,50): warning C4305: 'argument': truncation from 'int' to 'bool'
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\3D Geometry IMI Valves\CIMI.cpp(5772,61): warning C4305: 'argument': truncation from 'int' to 'bool'
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\IMIEngineering\Release.vc142.x64\IMIEngineering.lib and object ..\..\Bin.Int\Geometry DLLs 3D\IMIEngineering\Release.vc142.x64\IMIEngineering.exp
+IMIEngineering.exp : warning LNK4070: /OUT:IMI.dll directive in .EXP differs from output filename '..\..\Bin.Int\Geometry DLLs 3D\IMIEngineering\Release.vc142.x64\IMIEngineering.dll'; ignoring directive
+  LINK : /LTCG specified but no code generation required; remove /LTCG from the link command line to improve linker performance
+IMIEngineering.exp : warning LNK4070: /OUT:IMI.dll directive in .EXP differs from output filename '..\..\Bin.Int\Geometry DLLs 3D\IMIEngineering\Release.vc142.x64\IMIEngineering.dll'; ignoring directive
+  IMI.vcxproj -> C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\IMIEngineering\Release.vc142.x64\IMIEngineering.dll
+  C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\IMIEngineering\Release.vc142.x64\IMIEngineering.dll
+  1 File(s) copied

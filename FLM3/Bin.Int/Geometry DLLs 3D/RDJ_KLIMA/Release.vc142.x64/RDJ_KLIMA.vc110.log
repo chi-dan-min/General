@@ -1,0 +1,155 @@
+﻿  StdAfx.cpp
+  RDJ_KLIMA.cpp
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(317,58): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(354,58): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(485,72): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(635,72): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(673,72): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(712,72): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(247,9): warning C4101: 'llen': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(249,9): warning C4101: 'lhoff': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(246,9): warning C4101: 'rhAZN': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(248,9): warning C4101: 'Ln': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(794,9): warning C4101: 'llen': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(796,9): warning C4101: 'lhoff': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(793,9): warning C4101: 'rhAZN': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(795,9): warning C4101: 'Ln': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2259,16): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2265,73): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2271,73): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2282,74): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2295,16): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2301,78): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2312,72): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2353,16): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2359,73): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2365,73): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2370,74): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2379,16): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2385,81): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2396,72): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2206,18): warning C4101: 'R': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2206,9): warning C4101: 'num_sym': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2500,9): warning C4101: 'width_hole': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(2499,9): warning C4101: 'ditance': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(4350,10): warning C4101: 'a': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(4463,10): warning C4101: 'a': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(4632,9): warning C4101: 'a': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(4793,9): warning C4101: 'a': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5174,14): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5195,14): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5209,14): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5268,14): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5283,14): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5298,14): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5312,14): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5332,9): warning C4101: 'a': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5355,30): warning C4101: 'llen': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5355,43): warning C4101: 'alfa': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5355,36): warning C4101: 'rhAZN': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5357,9): warning C4101: 'num': unreferenced local variable
+  (compiling source file '/RDJ_KLIMA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(1693,1): warning C4700: uninitialized local variable 'disRect' used
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5649,1): warning C4700: uninitialized local variable 'llen' used
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5653,1): warning C4700: uninitialized local variable 'rh' used
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5716,1): warning C4700: uninitialized local variable 'llen' used
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RDJ_KLIMA.vc110\RDJ_KLIMA.cpp(5720,1): warning C4700: uninitialized local variable 'rh' used
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\RDJ_KLIMA\Release.vc110.x64\RDJ_KLIMA.lib and object ..\..\Bin.Int\Geometry DLLs 3D\RDJ_KLIMA\Release.vc110.x64\RDJ_KLIMA.exp
+  RDJ_KLIMA.vc110.vcxproj -> C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\RDJ_KLIMA\Release.vc110.x64\RDJ_KLIMA.dll
+  C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\RDJ_KLIMA\Release.vc110.x64\RDJ_KLIMA.dll
+  1 File(s) copied

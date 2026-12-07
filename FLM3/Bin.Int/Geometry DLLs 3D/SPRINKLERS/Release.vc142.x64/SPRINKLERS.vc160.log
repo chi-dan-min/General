@@ -1,0 +1,30 @@
+﻿  StdAfx.cpp
+  SPRINKLERS.cpp
+E:\FluidDesk\FLM3\Geometry DLLs 3D\SPRINKLERS.vc160\SPRINKLERS.cpp(610,58): warning C4101: 'geo_t': unreferenced local variable
+  (compiling source file '/SPRINKLERS.cpp')
+  
+E:\FluidDesk\FLM3\Geometry DLLs 3D\SPRINKLERS.vc160\SPRINKLERS.cpp(1175,21): warning C4101: 'A2': unreferenced local variable
+  (compiling source file '/SPRINKLERS.cpp')
+  
+E:\FluidDesk\FLM3\Geometry DLLs 3D\SPRINKLERS.vc160\SPRINKLERS.cpp(1175,25): warning C4101: 'B2': unreferenced local variable
+  (compiling source file '/SPRINKLERS.cpp')
+  
+E:\FluidDesk\FLM3\Geometry DLLs 3D\SPRINKLERS.vc160\SPRINKLERS.cpp(1175,29): warning C4101: 'C2': unreferenced local variable
+  (compiling source file '/SPRINKLERS.cpp')
+  
+E:\FluidDesk\FLM3\Geometry DLLs 3D\SPRINKLERS.vc160\SPRINKLERS.cpp(2632,38): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/SPRINKLERS.cpp')
+  
+E:\FluidDesk\FLM3\Geometry DLLs 3D\SPRINKLERS.vc160\SPRINKLERS.cpp(2656,38): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/SPRINKLERS.cpp')
+  
+E:\FluidDesk\FLM3\Geometry DLLs 3D\SPRINKLERS.vc160\SPRINKLERS.cpp(2774,38): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/SPRINKLERS.cpp')
+  
+E:\FluidDesk\FLM3\Geometry DLLs 3D\SPRINKLERS.vc160\SPRINKLERS.cpp(2798,38): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/SPRINKLERS.cpp')
+  
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\SPRINKLERS\Release.vc142.x64\SPRINKLERS.lib and object ..\..\Bin.Int\Geometry DLLs 3D\SPRINKLERS\Release.vc142.x64\SPRINKLERS.exp
+  SPRINKLERS.vc160.vcxproj -> E:\FluidDesk\FLM3\Bin.Int\Geometry DLLs 3D\SPRINKLERS\Release.vc142.x64\SPRINKLERS.dll
+  E:\FluidDesk\FLM3\Bin.Int\Geometry DLLs 3D\SPRINKLERS\Release.vc142.x64\SPRINKLERS.dll
+  1 File(s) copied

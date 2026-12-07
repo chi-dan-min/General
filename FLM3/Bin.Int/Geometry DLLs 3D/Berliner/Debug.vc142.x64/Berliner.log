@@ -1,0 +1,10 @@
+﻿  Berliner.cpp
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\BerlinerLuft\Berliner.cpp(208,13): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/Berliner.cpp')
+  
+  Berliner.vcxproj -> C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\Berliner\Debug.vc142.x64\Berliner.dll
+  C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\Berliner\Debug.vc142.x64\Berliner.dll
+  Sharing violation
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: The command "xcopy /Y "C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\Berliner\Debug.vc142.x64\Berliner.dll" "C:\Program Files\FLUID DESK\FLM3 BIM\Library\Install"
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: 
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(166,5): error MSB3073: :VCEnd" exited with code 4.

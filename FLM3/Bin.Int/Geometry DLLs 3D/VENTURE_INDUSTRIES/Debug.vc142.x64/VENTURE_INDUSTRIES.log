@@ -1,0 +1,43 @@
+﻿  StdAfx.cpp
+  VENTURE_INDUSTRIES.cpp
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(10885,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(11532,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(11823,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(12115,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(12284,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(12644,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(12873,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(14649,66): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(14664,66): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(19446,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(19840,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\VENTURE_INDUSTRIES\VENTURE_INDUSTRIES.cpp(20066,8): warning C4101: 'roof_base': unreferenced local variable
+  (compiling source file '/VENTURE_INDUSTRIES.cpp')
+  
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\VENTURE_INDUSTRIES\Debug.vc142.x64\VENTURE INDUSTRIES.lib and object ..\..\Bin.Int\Geometry DLLs 3D\VENTURE_INDUSTRIES\Debug.vc142.x64\VENTURE INDUSTRIES.exp
+VENTURE INDUSTRIES.exp : warning LNK4070: /OUT:VENTURE_INDUSTRIES.dll directive in .EXP differs from output filename '..\..\Bin.Int\Geometry DLLs 3D\VENTURE_INDUSTRIES\Debug.vc142.x64\VENTURE INDUSTRIES.dll'; ignoring directive
+  VENTURE_INDUSTRIES.vcxproj -> C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\VENTURE_INDUSTRIES\Debug.vc142.x64\VENTURE INDUSTRIES.dll
+  C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\VENTURE_INDUSTRIES\Debug.vc142.x64\VENTURE INDUSTRIES.dll
+  1 File(s) copied

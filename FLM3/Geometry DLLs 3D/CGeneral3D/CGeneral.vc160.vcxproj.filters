@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="FLM3">
+      <UniqueIdentifier>{ddebf94c-3bf9-4aea-ac0b-2a94a812d56c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FLM3\Geo">
+      <UniqueIdentifier>{f89f49c5-0840-4aff-a760-5be23c268f33}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\FLM3\Geo\FdPoint3d.h">
+      <Filter>FLM3\Geo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\FLM3\Geo\FdVector3d.h">
+      <Filter>FLM3\Geo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\FLM3\Geo\PnGeometry.h">
+      <Filter>FLM3\Geo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\FLM3\Geo\PnGeometry3d.h">
+      <Filter>FLM3\Geo</Filter>
+    </ClInclude>
+    <ClInclude Include="CGeneral.h" />
+    <ClInclude Include="StdAfx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CGeneral.cpp" />
+    <ClCompile Include="StdAfx.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CGeneral.def" />
+  </ItemGroup>
+</Project>

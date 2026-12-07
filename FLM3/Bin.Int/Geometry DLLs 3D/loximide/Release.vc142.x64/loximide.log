@@ -1,0 +1,9 @@
+﻿  StdAfx.cpp
+  loximide.cpp
+E:\FluidDesk\FLM3\Geometry DLLs 3D\Loximide\loximide.cpp(1370,9): warning C4244: 'return': conversion from 'double' to 'short', possible loss of data
+  (compiling source file '/loximide.cpp')
+  
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\loximide\Release.vc142.x64\loximide.lib and object ..\..\Bin.Int\Geometry DLLs 3D\loximide\Release.vc142.x64\loximide.exp
+  loximide.vcxproj -> E:\FluidDesk\FLM3\Bin.Int\Geometry DLLs 3D\loximide\Release.vc142.x64\loximide.dll
+  Could Not Find C:\Program Files\FLUID DESK\FLM3 BIM\Library\Install\konwektor.dll
+          1 file(s) copied.

@@ -1,0 +1,21 @@
+﻿  RSP_STRONA.cpp
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RSP_STRONA.vc160\RSP_STRONA.cpp(329,63): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RSP_STRONA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RSP_STRONA.vc160\RSP_STRONA.cpp(334,64): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RSP_STRONA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RSP_STRONA.vc160\RSP_STRONA.cpp(342,64): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RSP_STRONA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RSP_STRONA.vc160\RSP_STRONA.cpp(347,64): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/RSP_STRONA.cpp')
+  
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\RSP_STRONA.vc160\RSP_STRONA.cpp(3046,15): warning C4101: 'C': unreferenced local variable
+  (compiling source file '/RSP_STRONA.cpp')
+  
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\RSP_STRONA\Release.vc142.x64\KZO_RSP.lib and object ..\..\Bin.Int\Geometry DLLs 3D\RSP_STRONA\Release.vc142.x64\KZO_RSP.exp
+KZO_RSP.exp : warning LNK4070: /OUT:RSP_STRONA.dll directive in .EXP differs from output filename '..\..\Bin.Int\Geometry DLLs 3D\RSP_STRONA\Release.vc142.x64\KZO_RSP.dll'; ignoring directive
+  RSP_STRONA.vc160.vcxproj -> C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\RSP_STRONA\Release.vc142.x64\KZO_RSP.dll
+  C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\RSP_STRONA\Release.vc142.x64\KZO_RSP.dll
+  1 File(s) copied

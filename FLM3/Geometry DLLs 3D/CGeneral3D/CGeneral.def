@@ -1,0 +1,6 @@
+; CGeneral.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CGeneral"
+
+EXPORTS
+	MakeFCBlock3d		PRIVATE

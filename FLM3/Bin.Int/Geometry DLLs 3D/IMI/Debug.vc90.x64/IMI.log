@@ -1,0 +1,2 @@
+﻿  CIMI.cpp
+LINK : fatal error LNK1104: cannot open file '..\..\Bin\Release.vc90.x64\LibS\FLM3Geo.lib'

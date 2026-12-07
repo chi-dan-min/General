@@ -1,0 +1,23 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\fluiddesk\\flm3\\geometry dlls 3d\\grundfos\\grundfos.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\pngeometry3d.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\pngeometry.h",
+            "e:\\fluiddesk\\flm3\\flm3\\fluidlib\\fdstruct.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\fdpoint3d.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\fdvector3d.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\int\\geocache3dint.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\int\\symbolsint.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\int\\grillsint.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\int\\tubularprimitivesint.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\int\\rectangularprimitivesint.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\int\\vascoprimitivesint.h",
+            "e:\\fluiddesk\\flm3\\flm3\\geo\\int\\bowlprimitivesint.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "..\\..\\Bin.Int\\Geometry DLLs 3D\\GRUNDFOS\\Debug.vc142.x64\\GRUNDFOS.obj",
+            "outputs": [
+                "..\\..\\Bin.Int\\Geometry DLLs 3D\\GRUNDFOS\\Debug.vc142.x64\\GRUNDFOS.h.obj.dt.module.json",
+                "..\\..\\Bin.Int\\Geometry DLLs 3D\\GRUNDFOS\\Debug.vc142.x64\\GRUNDFOS.h.obj.dt.d.json",
+                "..\\..\\Bin.Int\\Geometry DLLs 3D\\GRUNDFOS\\Debug.vc142.x64\\GRUNDFOS.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

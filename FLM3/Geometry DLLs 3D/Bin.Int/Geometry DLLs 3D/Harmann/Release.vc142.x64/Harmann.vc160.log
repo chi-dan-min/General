@@ -1,0 +1,5 @@
+﻿  StdAfx.cpp
+  Harmann.cpp
+C:\Users\84342\tri_het_suy\Documents\FLM3\Geometry DLLs 3D\Harmann\Harmann\Harmann.h(4,10): error C1083: Cannot open include file: 'Geo/PnGeometry3D.h': No such file or directory
+  (compiling source file '/Harmann.cpp')
+  

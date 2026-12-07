@@ -1,0 +1,17 @@
+﻿  Gryfit.cpp
+C:\Users\84342\Downloads\FLM3\Geometry DLLs 3D\Gryfit 3D\Gryfit.cpp(672,44): warning C4838: conversion from 'int' to 'double' requires a narrowing conversion
+  (compiling source file '/Gryfit.cpp')
+  
+C:\Users\84342\Downloads\FLM3\Geometry DLLs 3D\Gryfit 3D\Gryfit.cpp(10719,8): warning C4101: 'wm': unreferenced local variable
+  (compiling source file '/Gryfit.cpp')
+  
+C:\Users\84342\Downloads\FLM3\Geometry DLLs 3D\Gryfit 3D\Gryfit.cpp(10718,8): warning C4101: '_ib': unreferenced local variable
+  (compiling source file '/Gryfit.cpp')
+  
+C:\Users\84342\Downloads\FLM3\Geometry DLLs 3D\Gryfit 3D\Gryfit.cpp(10716,8): warning C4101: 'WM': unreferenced local variable
+  (compiling source file '/Gryfit.cpp')
+  
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\Gryfit\Release.vc110.x64\Gryfit.lib and object ..\..\Bin.Int\Geometry DLLs 3D\Gryfit\Release.vc110.x64\Gryfit.exp
+  Gryfit.vc110.vcxproj -> C:\Users\84342\Downloads\FLM3\Bin.Int\Geometry DLLs 3D\Gryfit\Release.vc110.x64\Gryfit.dll
+  C:\Users\84342\Downloads\FLM3\Bin.Int\Geometry DLLs 3D\Gryfit\Release.vc110.x64\Gryfit.dll
+  1 File(s) copied

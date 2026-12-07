@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "..\\..\\Bin.Int\\Geometry DLLs 3D\\konwektor\\Release.vc142.x64\\konwektor.obj",
+            "outputs": [
+                "..\\..\\Bin.Int\\Geometry DLLs 3D\\konwektor\\Release.vc142.x64\\konwektor.cpp.obj.dt.module.json",
+                "..\\..\\Bin.Int\\Geometry DLLs 3D\\konwektor\\Release.vc142.x64\\konwektor.cpp.obj.dt.d.json",
+                "..\\..\\Bin.Int\\Geometry DLLs 3D\\konwektor\\Release.vc142.x64\\KONWEKTOR.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+﻿  Rosenburg.cpp
+     Creating library ..\..\Bin.Int\Geometry DLLs 3D\Rosenburg\Debug.vc142.x64\ROSENBERG.lib and object ..\..\Bin.Int\Geometry DLLs 3D\Rosenburg\Debug.vc142.x64\ROSENBERG.exp
+ROSENBERG.exp : warning LNK4070: /OUT:Rosenburg.dll directive in .EXP differs from output filename '..\..\Bin.Int\Geometry DLLs 3D\Rosenburg\Debug.vc142.x64\ROSENBERG.dll'; ignoring directive
+  Rosenburg.vc160.vcxproj -> C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\Rosenburg\Debug.vc142.x64\ROSENBERG.dll
+  C:\Users\84342\tri_het_suy\Documents\FLM3\Bin.Int\Geometry DLLs 3D\Rosenburg\Debug.vc142.x64\ROSENBERG.dll
+  1 File(s) copied
